@@ -1,6 +1,6 @@
 # 机掷专家 — 全球校园算法精英与人工智能大赛参赛代码
 
-> **TEAM370029 | 南京集域科技**
+> **TEAM370029 | 南京机御科技**
 
 基于 STM32F429 + STM32F103 双 MCU 架构，搭配 OpenMV 视觉模块的自主抓取与投掷机器人。
 
@@ -55,6 +55,4 @@
 - **调试**: J-Link / ST-Link
 - **配置**: STM32CubeMX (.ioc 文件)
 
-## 版权
 
-© 2024 Nanjing JIYU Technology Co.,Ltd. All rights reserved.
